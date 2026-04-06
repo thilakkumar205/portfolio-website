@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Thilak Kumar | AWS Cloud & DevOps Engineer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- Floating Social Icons -->
+  <div class="floating-social" aria-label="Social links">
+    <a href="mailto:thilakkumar205@gmail.com" aria-label="Email Thilak"><i class="fas fa-envelope"></i></a>
+    <a href="#" aria-label="LinkedIn profile (coming soon)"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#" aria-label="GitHub profile (coming soon)"><i class="fab fa-github"></i></a>
+    <a href="https://wa.me/918549863438" target="_blank" aria-label="WhatsApp Thilak"><i class="fab fa-whatsapp"></i></a>
+  </div>
+
+  <!-- Floating WhatsApp -->
+  <a
+    href="https://wa.me/918549863438?text=Hi%20Thilak,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect."
+    class="floating-whatsapp"
+    aria-label="Open WhatsApp chat with Thilak"
+    target="_blank"
+  >
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Experience Popup (Spain / Italy) -->
+  <div class="exp-popup-overlay" id="expPopupOverlay" aria-hidden="true">
+    <div
+      class="exp-popup glass"
+      id="expPopup"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="expTitle"
+      aria-describedby="expDesc"
+      tabindex="-1"
+    >
+      <div class="exp-flag-bar" id="expFlagBar"></div>
+      <button class="exp-close-btn" id="expCloseBtn" aria-label="Close popup">
+        <i class="fas fa-xmark"></i>
+      </button>
+      <div class="exp-popup-content">
+        <span class="exp-tag" id="expTag"></span>
+        <h3 class="exp-title" id="expTitle"></h3>
+        <p class="exp-desc" id="expDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main">
+      <div class="navbar-inner container">
+        <div class="nav-brand">
+          <span class="nav-logo-mark">TK</span>
+          <div class="nav-brand-text">
+            <span class="nav-brand-title">TK Thilak Kumar</span>
+            <span class="nav-brand-subtitle">AWS Cloud &amp; DevOps Engineer</span>
+          </div>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#awards">Awards</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero" class="section section-hero" data-reveal="fade-up">
+      <div class="container hero-wrapper">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <p class="hero-eyebrow">AWS Cloud &amp; DevOps Engineer</p>
+            <h1 class="hero-title">Thilak Kumar</h1>
+            <p class="hero-subtitle">
+              Experienced AWS Cloud &amp; DevOps Engineer with 3.5+ years of expertise in cloud infrastructure,
+              automation and CI/CD pipelines for global clients.
+            </p>
+
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <span class="meta-label">Location</span>
+                <span class="meta-value">Bengaluru, India · Open to Remote &amp; Onsite</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="meta-label">Onsite Experience</span>
+                <span class="meta-value">Spain &amp; Italy</span>
+              </div>
+            </div>
+
+            <div class="hero-stats" aria-label="Key statistics">
+              <div class="hero-stat">
+                <span class="hero-stat-number counter" data-target="3.5" data-decimals="1">0</span>
+                <span class="hero-stat-label">Years Experience</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number counter" data-target="10" data-decimals="0">0</span>
+                <span class="hero-stat-label">+ Projects</span>
+              </div>
+              <div class="hero-stat">
+                <span class="hero-stat-number counter" data-target="12" data-decimals="0">0</span>
+                <span class="hero-stat-label">Certifications</span>
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a
+                href="docs/resume/ThilakKumar_Resume_2025.pdf"
+                class="btn btn-primary btn-magnetic"
+                target="_blank"
+                aria-label="Download Thilak's resume"
+              >
+                <i class="fas fa-file-arrow-down"></i>
+                Download Resume
+              </a>
+              <a href="#contact" class="btn btn-outline btn-magnetic" aria-label="Scroll to contact section">
+                <i class="fas fa-paper-plane"></i>
+                Contact Me
+              </a>
+              <a href="#projects" class="btn btn-ghost btn-magnetic" aria-label="Scroll to projects section">
+                <i class="fas fa-diagram-project"></i>
+                View Projects
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-media" data-reveal="zoom-in">
+            <div class="hero-photo glass">
+              <img
+                src="images/profile/profile_ThilakKumar.jpg"
+                alt="Portrait of Thilak Kumar"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section section-about" data-reveal="fade-up">
+      <div class="container about-grid">
+        <div class="about-text">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-description">
+            AWS Cloud &amp; DevOps Engineer at Tata Consultancy Services with experience in onsite European projects
+            (Spain &amp; Italy). Specialized in AWS infrastructure, CI/CD automation, monitoring, and deployment
+            reliability.
+          </p>
+
+          <ul class="about-list">
+            <li>3.5+ years industry experience delivering cloud &amp; DevOps solutions.</li>
+            <li>Onsite collaboration with cross-functional teams in Spain &amp; Italy.</li>
+            <li>Hands-on with AWS, Terraform, CloudFormation, Jenkins, Docker, Kubernetes.</li>
+            <li>Strong focus on observability, reliability and cost-optimized architectures.</li>
+          </ul>
+        </div>
+
+        <aside class="about-card glass">
+          <h3>Quick Info</h3>
+          <ul>
+            <li><span>Location:</span> Bengaluru, India</li>
+            <li><span>Onsite:</span> Spain &amp; Italy</li>
+            <li><span>Primary Cloud:</span> Amazon Web Services (AWS)</li>
+            <li><span>Email:</span> <a href="mailto:thilakkumar205@gmail.com">thilakkumar205@gmail.com</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-skills" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Tech Stack</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card glass">
+            <div class="skill-card-header">
+              <h3>Cloud (AWS)</h3>
+              <span class="skill-level-label">Advanced</span>
+            </div>
+            <p>EC2, S3, IAM, VPC, CloudFormation, CloudWatch</p>
+            <div class="skill-progress" aria-hidden="true">
+              <div class="skill-progress-bar" data-level="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-card-header">
+              <h3>DevOps Tools</h3>
+              <span class="skill-level-label">Advanced</span>
+            </div>
+            <p>Jenkins, Docker, Kubernetes, Terraform, Ansible, Git</p>
+            <div class="skill-progress" aria-hidden="true">
+              <div class="skill-progress-bar" data-level="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-card-header">
+              <h3>OS &amp; Scripting</h3>
+              <span class="skill-level-label">Strong</span>
+            </div>
+            <p>Linux, Bash, Automation</p>
+            <div class="skill-progress" aria-hidden="true">
+              <div class="skill-progress-bar" data-level="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-card glass">
+            <div class="skill-card-header">
+              <h3>Other</h3>
+              <span class="skill-level-label">Proficient</span>
+            </div>
+            <p>Grafana, SDLC, Client Interaction, Communication</p>
+            <div class="skill-progress" aria-hidden="true">
+              <div class="skill-progress-bar" data-level="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE TIMELINE -->
+    <section id="experience" class="section section-experience" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline-item" data-reveal="fade-up">
+            <div class="timeline-icon">
+              <i class="fas fa-cloud"></i>
+            </div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">2022 – Present</span>
+              <h3>Tata Consultancy Services (TCS)</h3>
+              <p class="timeline-role">AWS Cloud &amp; DevOps Engineer · Bengaluru, India</p>
+              <ul>
+                <li>Building secure, scalable AWS environments for enterprise applications.</li>
+                <li>Implementing CI/CD pipelines and automation for microservices platforms.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal="fade-up">
+            <div class="timeline-icon">
+              <i class="fas fa-flag"></i>
+            </div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">Onsite · Spain</span>
+              <h3>European Client – Spain</h3>
+              <p class="timeline-role">AWS / DevOps Engineer</p>
+              <ul>
+                <li>Delivered cloud &amp; DevOps solutions for business-critical workloads.</li>
+                <li>Collaborated onsite with Spanish teams to improve reliability and observability.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-reveal="fade-up">
+            <div class="timeline-icon">
+              <i class="fas fa-globe-europe"></i>
+            </div>
+            <div class="timeline-content glass">
+              <span class="timeline-date">Onsite · Italy</span>
+              <h3>European Client – Italy</h3>
+              <p class="timeline-role">AWS / DevOps Engineer (Multiple Projects)</p>
+              <ul>
+                <li>Led automation of CI/CD pipelines and containerized deployments.</li>
+                <li>Standardized monitoring and cost-optimization practices across environments.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-projects" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Key Projects</h2>
+
+        <div class="projects-grid">
+          <article class="project-card glass" data-reveal="fade-up">
+            <div>
+              <h3>AWS Infra Automation &amp; CI/CD</h3>
+              <p class="project-meta"><i class="fas fa-location-dot"></i> Spain &amp; Italy · TCS</p>
+              <ul>
+                <li>Provisioned AWS environments using Terraform &amp; CloudFormation.</li>
+                <li>Built Jenkins pipelines for zero-downtime microservices deployments.</li>
+                <li>Implemented container orchestration with Docker &amp; Kubernetes.</li>
+              </ul>
+              <div class="project-tags">
+                <span>AWS</span><span>Terraform</span><span>Jenkins</span><span>Kubernetes</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass" data-reveal="fade-up">
+            <div>
+              <h3>Microservices CI/CD on EKS</h3>
+              <p class="project-meta"><i class="fas fa-database"></i> Internal DevOps Lab</p>
+              <ul>
+                <li>Implemented Git-based workflow with automated build &amp; deploy stages.</li>
+                <li>Configured blue/green strategies on Amazon EKS.</li>
+              </ul>
+              <div class="project-tags">
+                <span>EKS</span><span>Docker</span><span>Helm</span><span>Git</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass" data-reveal="fade-up">
+            <div>
+              <h3>DevOps Monitoring Automation</h3>
+              <p class="project-meta"><i class="fas fa-chart-line"></i> Observability PoC</p>
+              <ul>
+                <li>Automated CloudWatch alarms and Grafana dashboards for critical services.</li>
+                <li>Standardized alerting across multiple AWS accounts and regions.</li>
+              </ul>
+              <div class="project-tags">
+                <span>CloudWatch</span><span>Grafana</span><span>Lambda</span><span>Terraform</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS (TEXT-ONLY PREMIUM CARDS) -->
+    <section id="certifications" class="section section-certs" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Certifications &amp; Training</h2>
+
+        <!-- FEATURED CERTIFICATIONS -->
+        <div class="cert-featured">
+          <a class="cert-card featured glass" href="docs/certifications/AWS_Cloud_Practitioner_CLF_C02_2024.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">AWS Cloud Practitioner</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+
+          <a class="cert-card featured glass" href="docs/certifications/Terraform_Associate_Hashicorp_2025.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">Terraform Associate</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2025</span>
+          </a>
+
+          <a class="cert-card featured glass" href="docs/certifications/Docker_Kubernetes_Udemy_2023.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">Docker &amp; Kubernetes</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+
+          <a class="cert-card featured glass" href="docs/certifications/Jenkins_ZeroToHero_2024.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">Jenkins – Zero to Hero</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+        </div>
+
+        <!-- OTHER CERTIFICATIONS -->
+        <div class="cert-grid">
+          <a class="cert-card glass" href="docs/certifications/Linux_DevOps_Engineers_2024.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">Linux DevOps Engineers</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+
+          <a class="cert-card glass" href="docs/certifications/Git_GitHub_Essentials_2023.pdf" target="_blank">
+            <div class="cert-text">
+              <span class="cert-title">Git &amp; GitHub Essentials</span>
+              <span class="cert-cta">View Certificate</span>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS & APPRECIATIONS (WITH REAL IMAGES ON TOP ROW) -->
+    <section id="awards" class="section section-awards" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Awards &amp; Appreciations</h2>
+
+        <!-- FEATURED AWARDS GALLERY (REAL IMAGES) -->
+        <div class="cert-featured">
+          <a class="cert-card featured glass" href="docs/awards/OnTheSpot_Team_Award_2023.pdf" target="_blank">
+            <div class="award-card-body">
+              <div class="award-photo">
+                <img src="images/awards/OnTheSpot_Team_Award_2023.jpg" alt="On The Spot Team Award 2023" />
+              </div>
+              <div class="award-text">
+                <span class="cert-title">On The Spot Team Award</span>
+                <span class="cert-cta">View Award</span>
+              </div>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+
+          <a class="cert-card featured glass" href="docs/awards/Service_Commitment_Award_2023.pdf" target="_blank">
+            <div class="award-card-body">
+              <div class="award-photo">
+                <img src="images/awards/Service_Commitment_Award_2023.jpg" alt="Service Commitment Award 2023" />
+              </div>
+              <div class="award-text">
+                <span class="cert-title">Service Commitment Award</span>
+                <span class="cert-cta">View Award</span>
+              </div>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+
+          <a class="cert-card featured glass" href="docs/awards/StarOfTheMonth_Award_2024.pdf" target="_blank">
+            <div class="award-card-body">
+              <div class="award-photo">
+                <img src="images/awards/StarOfTheMonth_Award_2024.jpg" alt="Star of the Month Award 2024" />
+              </div>
+              <div class="award-text">
+                <span class="cert-title">Star of the Month</span>
+                <span class="cert-cta">View Award</span>
+              </div>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+        </div>
+
+        <!-- OTHER APPRECIATIONS GRID (ICON THUMBNAILS) -->
+        <div class="cert-grid">
+          <a class="cert-card glass" href="docs/appreciations/FeedbackEnabler_Appreciation_2024.pdf" target="_blank">
+            <div class="cert-card-body">
+              <div class="cert-thumb award-thumb">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-text">
+                <span class="cert-title">Feedback Enabler</span>
+                <span class="cert-cta">View Appreciation</span>
+              </div>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+
+          <a class="cert-card glass" href="docs/appreciations/TCS_AI_Idealgniter_Appreciation_2023.pdf" target="_blank">
+            <div class="cert-card-body">
+              <div class="cert-thumb award-thumb">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-text">
+                <span class="cert-title">TCS AI Idealgniter</span>
+                <span class="cert-cta">View Appreciation</span>
+              </div>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+
+          <a class="cert-card glass" href="docs/appreciations/TCS_AI_Spark_Appreciation_2024.pdf" target="_blank">
+            <div class="cert-card-body">
+              <div class="cert-thumb award-thumb">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-text">
+                <span class="cert-title">TCS AI Spark</span>
+                <span class="cert-cta">View Appreciation</span>
+              </div>
+            </div>
+            <span class="cert-year">2024</span>
+          </a>
+
+          <a class="cert-card glass" href="docs/appreciations/XcelerateVictor_Appreciation_2023.pdf" target="_blank">
+            <div class="cert-card-body">
+              <div class="cert-thumb award-thumb">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-text">
+                <span class="cert-title">Xcelerate Victor</span>
+                <span class="cert-cta">View Appreciation</span>
+              </div>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+
+          <a class="cert-card glass" href="docs/appreciations/XcelerateWarrior_Appreciation_2023.pdf" target="_blank">
+            <div class="cert-card-body">
+              <div class="cert-thumb award-thumb">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="cert-text">
+                <span class="cert-title">Xcelerate Warrior</span>
+                <span class="cert-cta">View Appreciation</span>
+              </div>
+            </div>
+            <span class="cert-year">2023</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-contact" data-reveal="fade-up">
+      <div class="container">
+        <h2 class="section-title">Contact Me</h2>
+
+        <form class="contact-form glass" id="contactForm" novalidate>
+          <div class="form-row">
+            <label class="sr-only" for="contact-name">Your Name</label>
+            <input id="contact-name" type="text" name="name" placeholder="Your Name" required />
+
+            <label class="sr-only" for="contact-email">Your Email</label>
+            <input id="contact-email" type="email" name="email" placeholder="Your Email" required />
+          </div>
+          <div class="form-row">
+            <label class="sr-only" for="contact-company">Company</label>
+            <input id="contact-company" type="text" name="company" placeholder="Company (optional)" />
+          </div>
+          <div class="form-row">
+            <label class="sr-only" for="contact-message">Your Message</label>
+            <textarea id="contact-message" name="message" placeholder="Your Message" rows="4" required></textarea>
+          </div>
+          <div class="form-row form-row-actions">
+            <button type="submit" class="btn btn-primary btn-magnetic">Send Message</button>
+          </div>
+          <p class="form-success" id="formSuccess">Thank you! I’ll get back to you shortly.</p>
+        </form>
+
+        <div class="contact-links" aria-label="Additional contact links">
+          <a href="mailto:thilakkumar205@gmail.com" aria-label="Email Thilak">
+            <i class="fas fa-envelope"></i>
+          </a>
+          <a href="#" aria-label="LinkedIn profile (coming soon)">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="#" aria-label="GitHub profile (coming soon)">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://wa.me/918549863438" aria-label="WhatsApp Thilak" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Thilak Kumar · AWS Cloud &amp; DevOps Engineer</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
